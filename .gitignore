@@ -35,5 +35,4 @@ diagnostics/
 
 # OS and editor
 .DS_Store
-.vscode/
 n8n/chmod 600 .env
