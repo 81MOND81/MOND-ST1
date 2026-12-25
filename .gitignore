@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# n8n runtime data
+n8n/n8n_data/
+n8n_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local configuration and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+
+# Backups - review separately before publishing
+backup/
+*.backup
+
+# Diagnostics - review separately
+diagnostics/
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
+
+# OS and editor
+.DS_Store
+.vscode/
+n8n/chmod 600 .env
